@@ -4,6 +4,8 @@
 
 This add-on allows Blender to use [Fountain](https://fountain.io/) to describe a storyboard or a screenplay if you prefer. 
 
+[[https://github.com/philippe-lavoie/blender-fountain-addon/blob/master/Screenshot.png]]
+
 ## Motivation
 
 Storyboarding is hard. Inside Blender, we can use grease pencil to help draw the animation. However, a script must start
